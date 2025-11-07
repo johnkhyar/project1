@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 1 - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <div id="navbar"></div>
+    <main class="container mt-8">
+        <section class="surface">
+            <h1>Contact Us</h1>
+            <p class="mt-2">We’re here to help with installations, repairs, and emergencies.</p>
+            <p class="mt-2"><strong>Hotline:</strong> +254 712 000 999</p>
+            <p class="mt-2"><strong>Email:</strong> support@kenvolt.co.ke</p>
+            <p class="mt-2"><strong>Hours:</strong> 24/7 for emergencies</p>
+        </section>
+
+        <section id="book" class="mt-8 surface">
+            <h2>Book a Technician</h2>
+            <form class="mt-4" action="#" method="post">
+                <div class="mt-4">
+                    <label for="name">Full Name</label><br>
+                    <input id="name" name="name" type="text" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #d1d5db;">
+                </div>
+                <div class="mt-4">
+                    <label for="phone">Phone Number</label><br>
+                    <input id="phone" name="phone" type="tel" required placeholder="e.g. 0712 123 456" style="width:100%;padding:10px;border-radius:8px;border:1px solid #d1d5db;">
+                </div>
+                <div class="mt-4">
+                    <label for="location">Location</label><br>
+                    <input id="location" name="location" type="text" required placeholder="Estate, Town/City" style="width:100%;padding:10px;border-radius:8px;border:1px solid #d1d5db;">
+                </div>
+                <div class="mt-4">
+                    <label for="issue">Describe the Issue</label><br>
+                    <textarea id="issue" name="issue" rows="4" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #d1d5db;"></textarea>
+                </div>
+                <div class="mt-4">
+                    <button class="btn" type="submit">Request Callback</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="js/nav.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
